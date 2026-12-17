@@ -1,6 +1,12 @@
 # HELISIM H125 firmware updates
 
-This is where the HELISIM Updater app finds the latest firmware for the HELISIM H125. You do not need to download anything from here yourself.
+Keep your HELISIM H125 up to date with the HELISIM Updater, a small app for Windows 10 and 11.
+
+## [Download HELISIM Updater](https://github.com/Helisim-AU/H125-Updater/raw/main/HelisimUpdater.exe)
+
+There is nothing to install: save the file and double-click it.
+
+The first time you open it, Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
 
 ## Updating your HELISIM H125
 
