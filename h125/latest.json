@@ -1,9 +1,9 @@
 {
     "product":  "H125",
-    "version":  "2.0.1",
-    "date":  "2026-12-17",
-    "notes":  "First firmware that reports its version. Faster response, safer calibration, hat-switch presses now work.",
-    "file":  "Helisim_H125_2.0.1.bin",
+    "version":  "2.0.2",
+    "date":  "2026-12-18",
+    "notes":  "Fixes pitch/roll swapped, yaw and cyclic grip buttons not working, and the status lights. Smoother axis response. Calibrate once after installing.",
+    "file":  "Helisim_H125_2.0.2.bin",
     "updater":  "1.1.0",
     "updaterUrl":  "https://github.com/Helisim-AU/H125-Updater#readme"
 }
